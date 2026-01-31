@@ -1,0 +1,14 @@
+# pixi environments
+.pixi
+*.egg-info
+
+# Python 快取
+__pycache__/
+*.py[cod]
+
+# 環境變數 (如果有 API Key 千萬不能上傳)
+.env
+
+# MacOS 系統檔 (如果隊友用 Mac)
+.DS_Store
+
